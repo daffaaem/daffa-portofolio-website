@@ -51,8 +51,8 @@ export default function CTA() {
                 className="group relative inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-bold rounded-xl hover:from-blue-700 hover:to-purple-700 transition-all shadow-lg hover:shadow-purple-500/50 hover:scale-105"
                 onClick={() => {
                   const link = document.createElement('a');
-                  link.href = "https://toymskelmxthrqhijkel.supabase.co/storage/v1/object/public/project/CV%20ATS%20DAFFA%20AMMAR%20MAHENDRA.pdf";
-                  link.download = "CV%20ATS%20DAFFA%20AMMAR%20MAHENDRA.pdf";
+                  link.href = "https://toymskelmxthrqhijkel.supabase.co/storage/v1/object/public/project/CV%20ATS%20Daffa%20Ammar.pdf";
+                  link.download = "CV%20ATS%20Daffa%20Ammar.pdf";
                   link.click();
                 }}
               >

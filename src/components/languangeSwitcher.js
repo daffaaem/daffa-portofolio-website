@@ -17,12 +17,12 @@ export default function LanguageSwitcher({ locale }) {
           rounded-full 
           backdrop-blur-md 
           bg-white/10 
-          border border-white/20
-          text-white 
+          border border-[#270f03]
+          text-[#11120D] 
           text-sm 
           shadow-xl
           hover:bg-white/20 
-          hover:shadow-blue-500/40 
+          hover:shadow-[#270f03] 
           transition-all 
           duration-300 
           flex items-center gap-2

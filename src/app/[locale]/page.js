@@ -1,5 +1,5 @@
 "use client";
-import Hero from "@/components/homepage/hero";
+import Hero from "@/components/homepage/hero1";
 import About from "@/components/homepage/about";
 import Skills from "@/components/homepage/skills";
 import Achievements from "@/components/homepage/achievements";

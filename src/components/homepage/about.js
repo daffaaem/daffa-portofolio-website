@@ -142,7 +142,7 @@ export default function About() {
 
               <div className="relative bg-gradient-to-br from-slate-800 to-slate-900 p-2 rounded-2xl border border-slate-700 shadow-2xl">
                 <Image
-                  src="https://toymskelmxthrqhijkel.supabase.co/storage/v1/object/public/project/foto_ktm.jpg"
+                  src="https://toymskelmxthrqhijkel.supabase.co/storage/v1/object/public/project/profil3.jpeg"
                   alt="Daffa Ammar Mahendra"
                   width={400}
                   height={400}
